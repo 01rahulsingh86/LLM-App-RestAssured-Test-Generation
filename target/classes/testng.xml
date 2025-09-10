@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Petstore API Test Suite" parallel="methods" thread-count="3">
+    <parameter name="baseUrl" value="https://petstore.swagger.io/v2"/>
+    
+    <test name="Petstore API Tests">
+        <classes>
+            <class name="com.example.api.tests.AddPetTest"/>
+            <class name="com.example.api.tests.UpdatePetTest"/>
+            <class name="com.example.api.tests.FindPetsByStatusTest"/>
+            <class name="com.example.api.tests.FindPetsByTagsTest"/>
+            <class name="com.example.api.tests.GetPetByIdTest"/>
+            <class name="com.example.api.tests.UpdatePetWithFormTest"/>
+            <class name="com.example.api.tests.DeletePetTest"/>
+            <class name="com.example.api.tests.UploadFileTest"/>
+            <class name="com.example.api.tests.GetInventoryTest"/>
+            <class name="com.example.api.tests.PlaceOrderTest"/>
+            <class name="com.example.api.tests.GetOrderByIdTest"/>
+            <class name="com.example.api.tests.DeleteOrderTest"/>
+            <class name="com.example.api.tests.CreateUserTest"/>
+            <class name="com.example.api.tests.CreateUsersWithArrayInputTest"/>
+            <class name="com.example.api.tests.CreateUsersWithListInputTest"/>
+            <class name="com.example.api.tests.LoginUserTest"/>
+            <class name="com.example.api.tests.LogoutUserTest"/>
+            <class name="com.example.api.tests.GetUserByNameTest"/>
+            <class name="com.example.api.tests.UpdateUserTest"/>
+            <class name="com.example.api.tests.DeleteUserTest"/>
+        </classes>
+    </test>
+</suite>

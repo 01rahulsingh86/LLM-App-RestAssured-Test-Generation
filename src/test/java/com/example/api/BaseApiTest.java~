@@ -1,0 +1,44 @@
+package com.example.api.tests;
+
+import io.restassured.RestAssured;
+import io.restassured.http.ContentType;
+import org.apache.commons.lang3.StringUtils;
+import org.testng.annotations.BeforeSuite;
+import org.testng.annotations.AfterSuite;
+import java.util.ArrayList;
+import java.util.List;
+
+public class BaseApiTest {
+
+    protected static final String BASE_URL = "https://petstore.swagger.io/v2";
+    private static final List<Object> resourcesForCleanup = new ArrayList<>();
+
+    @BeforeSuite
+    public void setUp() {
+        RestAssured.baseURI = BASE_URL;
+        RestAssured.defaultContentType = ContentType.JSON;
+        String token = System.getProperty("auth.token");
+        if (StringUtils.isNotBlank(token)) {
+            RestAssured.authentication = RestAssured.basic(token, "");
+        }
+    }
+
+    @AfterSuite
+    public void tearDown() {
+        for (Object resource : resourcesForCleanup) {
+            // Implement cleanup logic for each resource
+        }
+    }
+
+    protected void addResourceForCleanup(Object resource) {
+        resourcesForCleanup.add(resource);
+    }
+
+    protected io.restassured.http.Method getAuthenticatedRequest(String path) {
+        return getAuthenticatedRequest(path, null);
+    }
+
+    protected io.restassured.http.Method getAuthenticatedRequest(String path, Object body) {
+        return RestAssured.given().auth().preemptive().basic(System.getProperty("auth.token"), "").when().request(path, body);
+    }
+}

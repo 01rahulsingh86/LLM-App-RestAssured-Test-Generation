@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="methods" name="Failed suite [Petstore API Test Suite]" verbose="0">
+  <parameter name="baseUrl" value="https://petstore.swagger.io/v2"/>
+  <test thread-count="3" parallel="methods" name="Petstore API Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.example.api.tests.UpdateUserTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testUpdateUserSuccess"/>
+          <include name="globalTeardown"/>
+          <include name="testUpdateUserNotFound"/>
+        </methods>
+      </class> <!-- com.example.api.tests.UpdateUserTest -->
+      <class name="com.example.api.tests.PlaceOrderTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testPlaceOrderSuccess"/>
+          <include name="globalTeardown"/>
+        </methods>
+      </class> <!-- com.example.api.tests.PlaceOrderTest -->
+      <class name="com.example.api.tests.LoginUserTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="globalTeardown"/>
+          <include name="testLoginUserNotFound"/>
+        </methods>
+      </class> <!-- com.example.api.tests.LoginUserTest -->
+      <class name="com.example.api.tests.GetPetByIdTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testGetPetByIdNotFound"/>
+          <include name="globalTeardown"/>
+          <include name="testGetPetByIdSuccess"/>
+        </methods>
+      </class> <!-- com.example.api.tests.GetPetByIdTest -->
+      <class name="com.example.api.tests.GetInventoryTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="globalTeardown"/>
+          <include name="testGetInventoryNotFound"/>
+        </methods>
+      </class> <!-- com.example.api.tests.GetInventoryTest -->
+      <class name="com.example.api.tests.CreateUserTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testCreateUserSuccess"/>
+          <include name="globalTeardown"/>
+          <include name="testCreateUserNotFound"/>
+        </methods>
+      </class> <!-- com.example.api.tests.CreateUserTest -->
+      <class name="com.example.api.tests.AddPetTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testAddPetNotFound"/>
+          <include name="testAddPetSuccess"/>
+          <include name="globalTeardown"/>
+        </methods>
+      </class> <!-- com.example.api.tests.AddPetTest -->
+      <class name="com.example.api.tests.GetOrderByIdTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testGetOrderByIdNotFound"/>
+          <include name="globalTeardown"/>
+          <include name="testGetOrderByIdSuccess"/>
+        </methods>
+      </class> <!-- com.example.api.tests.GetOrderByIdTest -->
+      <class name="com.example.api.tests.UpdatePetWithFormTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testUpdatePetWithFormNotFound"/>
+          <include name="testUpdatePetWithFormSuccess"/>
+          <include name="globalTeardown"/>
+        </methods>
+      </class> <!-- com.example.api.tests.UpdatePetWithFormTest -->
+      <class name="com.example.api.tests.DeleteUserTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testDeleteUserNotFound"/>
+          <include name="globalTeardown"/>
+          <include name="testDeleteUserSuccess"/>
+        </methods>
+      </class> <!-- com.example.api.tests.DeleteUserTest -->
+      <class name="com.example.api.tests.CreateUsersWithArrayInputTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testCreateUsersWithArrayInputSuccess"/>
+          <include name="globalTeardown"/>
+          <include name="testCreateUsersWithArrayInputNotFound"/>
+        </methods>
+      </class> <!-- com.example.api.tests.CreateUsersWithArrayInputTest -->
+      <class name="com.example.api.tests.UploadFileTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testUploadFileSuccess"/>
+          <include name="globalTeardown"/>
+          <include name="testUploadFileNotFound"/>
+        </methods>
+      </class> <!-- com.example.api.tests.UploadFileTest -->
+      <class name="com.example.api.tests.DeleteOrderTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testDeleteOrderSuccess"/>
+          <include name="globalTeardown"/>
+          <include name="testDeleteOrderNotFound"/>
+        </methods>
+      </class> <!-- com.example.api.tests.DeleteOrderTest -->
+      <class name="com.example.api.tests.GetUserByNameTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testGetUserByNameSuccess"/>
+          <include name="globalTeardown"/>
+          <include name="testGetUserByNameNotFound"/>
+        </methods>
+      </class> <!-- com.example.api.tests.GetUserByNameTest -->
+      <class name="com.example.api.tests.FindPetsByStatusTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testFindPetsByStatusNotFound"/>
+          <include name="globalTeardown"/>
+        </methods>
+      </class> <!-- com.example.api.tests.FindPetsByStatusTest -->
+      <class name="com.example.api.tests.LogoutUserTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="globalTeardown"/>
+          <include name="testLogoutUserNotFound"/>
+        </methods>
+      </class> <!-- com.example.api.tests.LogoutUserTest -->
+      <class name="com.example.api.tests.DeletePetTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testDeletePetSuccess"/>
+          <include name="testDeletePetNotFound"/>
+          <include name="globalTeardown"/>
+        </methods>
+      </class> <!-- com.example.api.tests.DeletePetTest -->
+      <class name="com.example.api.tests.FindPetsByTagsTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testFindPetsByTagsNotFound"/>
+          <include name="globalTeardown"/>
+        </methods>
+      </class> <!-- com.example.api.tests.FindPetsByTagsTest -->
+      <class name="com.example.api.tests.CreateUsersWithListInputTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="globalTeardown"/>
+          <include name="testCreateUsersWithListInputSuccess"/>
+          <include name="testCreateUsersWithListInputNotFound"/>
+        </methods>
+      </class> <!-- com.example.api.tests.CreateUsersWithListInputTest -->
+      <class name="com.example.api.tests.UpdatePetTest">
+        <methods>
+          <include name="globalSetup"/>
+          <include name="testUpdatePetSuccess"/>
+          <include name="testUpdatePetNotFound"/>
+          <include name="globalTeardown"/>
+        </methods>
+      </class> <!-- com.example.api.tests.UpdatePetTest -->
+    </classes>
+  </test> <!-- Petstore API Tests(failed) -->
+</suite> <!-- Failed suite [Petstore API Test Suite] -->
